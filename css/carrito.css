@@ -1,0 +1,162 @@
+/* Carrito */
+
+#contenedor-carrito {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.layout-carrito {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    width: 100%;
+    align-items: start;
+}
+
+.productos-carrito {
+    min-width: 0;
+    width: 100%;
+}
+
+.card-carrito {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    text-align: left;
+}
+
+.imagen-carrito {
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.info-producto {
+    flex: 1;
+    min-width: 0;
+}
+
+.titulo-producto {
+    font-size: 1.8rem;
+    margin-bottom: .5rem;
+}
+
+.precio-unitario {
+    font-size: 1.4rem;
+}
+
+.precio-producto,
+.subtotal-producto {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* Cantidades */
+
+.control-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-cantidad {
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border-radius: .5rem;
+}
+
+.cantidad {
+    min-width: 2rem;
+    text-align: center;
+}
+
+/* Botones */
+
+.btn-eliminar-carrito,
+.btn-vaciar-carrito {
+    background-color: transparent;
+    color: #B94A35;
+    border: 1px solid #B94A35;
+    border-radius: 1rem;
+}
+
+.btn-eliminar-carrito:hover,
+.btn-vaciar-carrito:hover {
+    background-color: #B94A35;
+    border-color: #B94A35;
+    color: #FFF5EE;
+}
+
+.btn-vaciar-carrito {
+    width: 100%;
+}
+
+.acciones-carrito {
+    margin-top: 2rem;
+}
+
+/* Resumen */
+
+.resumen-carrito {
+    padding: 2rem;
+    background-color: #FFE5D6;
+    border-radius: 1rem;
+}
+
+.titulo-resumen {
+    margin-top: 0;
+}
+
+.total-carrito {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #C97B62;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+#resumen-carrito:empty {
+    display: none;
+}
+
+.layout-carrito:has(#resumen-carrito:empty) {
+    grid-template-columns: 1fr;
+}
+
+/* Carrito vacío */
+
+.carrito-vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+    .layout-carrito {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-carrito {
+        gap: 1rem;
+    }
+
+    .imagen-carrito {
+        width: 7.5rem;
+        height: 7.5rem;
+    }
+
+    .btn-eliminar-carrito {
+        width: 100%;
+    }
+}

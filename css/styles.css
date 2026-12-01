@@ -1,0 +1,300 @@
+
+/* Estilos generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Quicksand", sans-serif;
+    font-size: 1.6rem;
+    background-color: #FFF5EE;
+    color: #5A3025;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+    padding-bottom: 2rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    margin-bottom: 4%;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.15;
+    margin: 3rem 0;
+}
+
+h2 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+/* Header y footer */
+
+header,
+footer {
+    background-color: #FFD6C2;
+    width: 100%;
+    min-height: 10rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem;
+}
+
+footer {
+    padding: 4rem;
+}
+
+.logo {
+    width: 10rem;
+    flex-shrink: 0;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.main-nav li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 2rem;
+    transition: color .3s ease-in-out;
+}
+
+.main-nav li a:hover {
+    color: #E96F50;
+}
+
+/* Utilidades de display */
+
+.d-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.d-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+/* Dimensiones */
+
+.w-70 {
+    width: 70%;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+/* Espaciado */
+
+.p-1 {
+    padding: 1rem;
+}
+
+.p-2 {
+    padding: 2rem;
+}
+
+.pb-4 {
+    padding-bottom: 4rem;
+}
+
+.gap-2 {
+    gap: 2rem;
+}
+
+/* Colores */
+
+.bg-primary {
+    background-color: #F58262;
+}
+
+.bg-secondary {
+    background-color: #FFE5D6;
+}
+
+.text-dark {
+    color: #5A3025;
+}
+
+/* Otras utilidades */
+
+.border-radius {
+    border-radius: 1rem;
+}
+
+.text-decoration-none {
+    text-decoration: none;
+}
+
+.list-unstyled {
+    list-style: none;
+}
+
+/* Tarjetas */
+
+.card {
+    background-color: #FFE5D6;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    box-shadow: 0 4px 4px #C97B62;
+}
+
+.card-producto img {
+    height: 22rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.card-producto .btn {
+    margin-top: auto;
+}
+
+.precio-producto {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* Botones */
+
+.btn {
+    display: inline-block;
+    cursor: pointer;
+    color: #5A3025;
+    border: 1px solid #F58262;
+    padding: .5rem 1rem;
+    background-color: #F58262;
+    font-family: inherit;
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: all .3s ease-in-out;
+}
+
+.btn:hover {
+    border-color: #E96F50;
+    background-color: #E96F50;
+}
+
+.btn:focus-visible {
+    outline: 2px solid #5A3025;
+    outline-offset: 3px;
+}
+
+/* Hero */
+
+.hero {
+    background-image: url("../img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 2rem 4rem;
+    color: #FFE5D6;
+}
+
+/* Contador del carrito */
+
+#contador-carrito:not(:empty) {
+    background-color: #5A3025;
+    color: #FFF5EE;
+    padding: .3rem .7rem;
+    border-radius: 2rem;
+    font-size: 1.2rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    header,
+    footer {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav li a {
+        font-size: 1.4rem;
+        padding: .5rem;
+    }
+
+    main {
+        width: 90%;
+        margin-top: 2rem;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    .w-70 {
+        width: 100%;
+    }
+
+    .d-flex {
+        flex-direction: column;
+    }
+
+    .hero {
+        height: 35rem;
+        padding: 2rem;
+    }
+}
