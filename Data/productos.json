@@ -1,0 +1,35 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Budín de limón",
+    "descripcion": "Budín artesanal glaseado",
+    "precio": 5000,
+    "categoria": "Pastelería",
+    "img": "img/budin.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Croissant",
+    "descripcion": "Croissant artesanal crocante",
+    "precio": 1333,
+    "categoria": "Panadería",
+    "img": "img/croissant.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Pancake",
+    "descripcion": "Pancakes caseros y esponjosos",
+    "precio": 25000,
+    "categoria": "Desayunos",
+    "img": "img/pancakes.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Pan casero",
+    "descripcion": "Pan artesanal de masa madre",
+    "precio": 3000,
+    "categoria": "Panadería",
+    "img": "img/pan.jpg"
+  }
+]

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Tienda</title>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="./index.html"><img src="./img/Icono panaderia.png" alt="Logo Panadería"></a>
+        <nav class="header-nav">
+            <ul class="main-nav list-unstyled">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./pages/productos.html">Productos</a></li>
+                <li><a href="./pages/resenas.html">Reseñas</a></li>
+                <li><a href="./pages/contacto.html">Contacto</a></li>
+                <li>
+                    <!--👉 Agregar un link al carrito, con un ID para el contador -->
+                    <a href="./pages/carrito.html" class="carrito-icono">🛒<span id="contador-carrito"></span></a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="d-flex flex-column gap-2 hero w-100">
+            <div></div>
+            <div>
+
+                <h1 class>El sabor de lo hecho en casa</h1>
+
+                <p>
+                    Panes, pasteles y delicias artesanales elaborados
+                    con ingredientes seleccionados y mucho cariño.
+                </p>
+                <br>
+                <a class="btn border-radius p-1 text-decoration-none" href="./pages/productos.html">
+                    Ver nuestros productos
+                </a>
+            </div>
+        </section>
+        <section>
+            <h2>Tradición, dedicación y sabor</h2>
+            </div>
+
+            <p>
+                Creemos que las mejores recetas son aquellas que se comparten.
+                Por eso, cada día elaboramos nuestros productos de manera
+                artesanal, cuidando cada detalle desde la selección de los
+                ingredientes hasta el momento en que llegan a tu mesa.
+            </p>
+        </section>
+
+        <section>
+
+            <h2>Nuestras especialidades</h2>
+
+            <div class="d-flex gap-2">
+
+                <article class="card">
+                    <h3>Panadería</h3>
+
+                    <p>
+                        Panes frescos y elaborados artesanalmente
+                        para acompañar todos tus días.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Pastelería</h3>
+
+                    <p>
+                        Tortas, budines y preparaciones dulces
+                        para disfrutar en cualquier momento.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Dulces y desayunos</h3>
+
+                    <p>
+                        Opciones ideales para comenzar el día
+                        o darte un pequeño gusto.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="d-flex flex-column gap-2">
+
+            <h2>¿Tenés alguna consulta?</h2>
+
+            <p>
+                Estamos para ayudarte. Contactanos para realizar pedidos,
+                consultar disponibilidad o conocer más sobre nuestros productos.
+            </p>
+
+            <a class="btn text-decoration-none border-radius p-1" href="./pages/contacto.html">
+                Contactanos
+            </a>
+
+        </section>
+
+    </main>
+    <footer class="pb-2">
+        <p>Panadería artesanal hecha con dedicación</p>
+        <nav>
+            <ul class="footer-list d-flex flex-column">
+                <h3 class="d-flex">Seguinos</h3>
+                <br>
+                <li class="list-unstyled"><a class="text-decoration-none"
+                        href="https://www.instagram.com/panaderia_artesanal/" target="_blank" rel="noopener noreferrer">
+                        <p>Instagram</p>
+                    </a></li>
+                <li class="list-unstyled"><a class="text-decoration-none" href="https://wa.me/1234567890"
+                        target="_blank" rel="noopener noreferrer">
+                        <p>Facebook</p>
+                    </a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!--👉 Agregar type module y enlace al index.js -->
+    <script src="./js/index.js" type="module"></script>
+    <script src="./js/carrito.js" type="module"></script>
+</body>
+
+</html>

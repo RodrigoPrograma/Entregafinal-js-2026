@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito</title>
+    <link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/carrito.css">
+  </head>
+  <body>
+    <header>
+        <a class="logo" href="../index.html"><img src="../img/Icono panaderia.png" alt="Logo Panadería"></a>
+        <nav class="header-nav">
+            <ul class="main-nav list-unstyled">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../pages/productos.html">Productos</a></li>
+                <li><a href="../pages/resenas.html">Reseñas</a></li>
+                <li><a href="../pages/contacto.html">Contacto</a></li>
+                <li>
+            <a href="../pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas">
+        <!-- Productos del carrito -->
+      </section>
+      <div id="acciones-carrito" class="acciones-carrito">
+        <!-- Botones de eliminar y finalizar compra se agregan desde JS -->
+      </div>
+      <section id="resumen-carrito">
+        <!-- Aca ira el resumen del carrito -->
+      </section>
+    </main>
+    <footer class="pb-2">
+        <p>Panadería artesanal hecha con dedicación</p>
+        <nav >
+            <ul class="footer-list d-flex flex-column">
+                <h3 class="d-flex">Seguinos</h3>
+                <br>
+                <li class="list-unstyled"><a class="text-decoration-none" href="https://www.instagram.com/panaderia_artesanal/" target="_blank" rel="noopener noreferrer">
+                    <p>Instagram</p>
+                </a></li>
+                <li class="list-unstyled"><a class="text-decoration-none" href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
+                    <p>Facebook</p>
+                </a></li>
+            </ul>
+        </nav>
+    </footer>
+
+    <!--👉 Agregar type module y enlace al carrito.js -->
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>

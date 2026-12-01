@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <title>Productos | Panadería artesanal</title>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="../index.html">
+            <img src="../img/Icono panaderia.png"
+                 alt="Logo Panadería">
+        </a>
+
+        <nav class="header-nav" aria-label="Navegación principal">
+            <ul class="main-nav list-unstyled">
+                <li>
+                    <a href="../index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="./productos.html"
+                       aria-current="page">Productos</a>
+                </li>
+                <li>
+                    <a href="./resenas.html">Reseñas</a>
+                </li>
+                <li>
+                    <a href="./contacto.html">Contacto</a>
+                </li>
+                <li>
+                    <a href="./carrito.html"
+                       class="carrito-icono"
+                       aria-label="Carrito de compras">
+                        🛒
+                        <span id="contador-carrito"
+                              aria-live="polite"></span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero w-100">
+            <h1>Nuestros productos</h1>
+            <p>Descubrí el sabor de lo hecho en casa.</p>
+        </section>
+
+        <section class="w-100">
+
+            <h2>Especialidades artesanales</h2>
+
+            <div id="contenedor-tarjetas"
+                 class="d-grid"
+                 aria-live="polite">
+                <!-- Productos generados desde JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Panadería artesanal hecha con dedicación.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script type="module" src="../js/productos.js"></script>
+
+</body>
+</html>

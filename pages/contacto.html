@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/contacto.css">
+
+    <title>Contacto | Panadería artesanal</title>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="../index.html">
+            <img src="../img/Icono panaderia.png" alt="Logo Panadería">
+        </a>
+
+        <nav class="header-nav" aria-label="Navegación principal">
+            <ul class="main-nav list-unstyled">
+                <li>
+                    <a href="../index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="./productos.html">Productos</a>
+                </li>
+                <li>
+                    <a href="./resenas.html">Reseñas</a>
+                </li>
+                <li>
+                    <a href="./contacto.html" aria-current="page">Contacto</a>
+                </li>
+                <li>
+                    <a href="./carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+                        🛒
+                        <span id="contador-carrito" aria-live="polite"></span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="d-flex flex-column gap-2 hero w-100">
+            <h1>Contacto</h1>
+            <p>Nos encantaría saber de vos.</p>
+        </section>
+
+        <section class="seccion-contacto">
+
+            <div class="info-contacto">
+                <h2>Estamos para ayudarte</h2>
+
+                <p>
+                    Si tenés alguna consulta sobre nuestros productos,
+                    querés realizar un pedido especial o dejarnos una
+                    sugerencia, podés comunicarte con nosotros.
+                </p>
+
+                <h3>Correo electrónico</h3>
+
+                <a href="mailto:info@nuestraempresa.com.ar">
+                    info@nuestraempresa.com.ar
+                </a>
+
+                <p>
+                    Gracias por elegir nuestros productos artesanales.
+                </p>
+            </div>
+
+            <form action="https://formspree.io/f/myezrogq" method="POST" class="formulario-contacto">
+
+                <h2>Envianos un mensaje</h2>
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="name" placeholder="Tu nombre" autocomplete="name" required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="nombre@correo.com" autocomplete="email"
+                    required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="message" placeholder="¿En qué podemos ayudarte?" rows="5"
+                    required></textarea>
+
+                <button type="submit" class="btn border-radius">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Panadería artesanal hecha con dedicación</p>
+
+        <nav>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="https://www.instagram.com/panaderia_artesanal/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+
+    <script src="./js/carrito.js" type="module"></script>
+
+</body>
+
+</html>
